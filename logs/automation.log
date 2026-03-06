@@ -1,0 +1,12 @@
+15:12:42.065 [main] INFO  testCases.TC001_AccountRegistraionTest - Providind customer detail
+15:12:44.018 [main] INFO  testCases.TC001_AccountRegistraionTest - Finished TC001_AccountRegistraionTest 
+15:12:59.867 [main] INFO  testCases.TC002_LoginTest - ****Starting TC_002_LoginTest****
+15:13:04.506 [main] INFO  testCases.TC002_LoginTest - ****finish TC_002_LoginTest****
+10:40:50.154 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\91979\eclipse-workspace\OpencartV121\master.xml"
+10:41:00.249 [main] INFO  testCases.TC001_AccountRegistraionTest - **** Starting TC001_AccountRegistraionTest ****
+10:41:00.526 [main] INFO  testCases.TC001_AccountRegistraionTest - Clicked on clickMyAccount Link
+10:41:01.421 [main] INFO  testCases.TC001_AccountRegistraionTest - Clicked on clickRegister Link
+10:41:01.456 [main] INFO  testCases.TC001_AccountRegistraionTest - Providind customer detail
+10:41:03.749 [main] INFO  testCases.TC001_AccountRegistraionTest - Finished TC001_AccountRegistraionTest 
+10:41:09.311 [main] INFO  testCases.TC002_LoginTest - ****Starting TC_002_LoginTest****
+10:41:14.495 [main] INFO  testCases.TC002_LoginTest - ****finish TC_002_LoginTest****

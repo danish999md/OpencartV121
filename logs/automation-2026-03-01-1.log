@@ -1,0 +1,52 @@
+12:16:22.623 [main] INFO  testCases.TC001_AccountRegistraionTest - **** Starting TC001_AccountRegistraionTest ****
+12:16:22.709 [main] INFO  testCases.TC001_AccountRegistraionTest - Clicked on clickMyAccount Link
+12:16:23.398 [main] INFO  testCases.TC001_AccountRegistraionTest - Clicked on clickRegister Link
+12:16:23.401 [main] INFO  testCases.TC001_AccountRegistraionTest - Providind customer detail
+12:16:24.886 [main] INFO  testCases.TC001_AccountRegistraionTest - Finished TC001_AccountRegistraionTest 
+14:16:12.102 [main] INFO  testCases.TC001_AccountRegistraionTest - **** Starting TC001_AccountRegistraionTest ****
+14:16:12.292 [main] INFO  testCases.TC001_AccountRegistraionTest - Clicked on clickMyAccount Link
+14:16:13.111 [main] INFO  testCases.TC001_AccountRegistraionTest - Clicked on clickRegister Link
+14:16:13.116 [main] INFO  testCases.TC001_AccountRegistraionTest - Providind customer detail
+14:16:16.705 [main] INFO  testCases.TC001_AccountRegistraionTest - Finished TC001_AccountRegistraionTest 
+14:22:16.202 [main] INFO  testCases.TC001_AccountRegistraionTest - **** Starting TC001_AccountRegistraionTest ****
+14:22:16.418 [main] INFO  testCases.TC001_AccountRegistraionTest - Clicked on clickMyAccount Link
+14:22:17.161 [main] INFO  testCases.TC001_AccountRegistraionTest - Clicked on clickRegister Link
+14:22:17.163 [main] INFO  testCases.TC001_AccountRegistraionTest - Providind customer detail
+14:22:19.215 [main] INFO  testCases.TC001_AccountRegistraionTest - Finished TC001_AccountRegistraionTest 
+14:22:25.063 [main] INFO  testCases.TC001_AccountRegistraionTest - **** Starting TC001_AccountRegistraionTest ****
+14:22:25.241 [main] INFO  testCases.TC001_AccountRegistraionTest - Clicked on clickMyAccount Link
+14:22:26.079 [main] INFO  testCases.TC001_AccountRegistraionTest - Clicked on clickRegister Link
+14:22:26.080 [main] INFO  testCases.TC001_AccountRegistraionTest - Providind customer detail
+14:22:28.292 [main] INFO  testCases.TC001_AccountRegistraionTest - Finished TC001_AccountRegistraionTest 
+14:23:57.310 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistraionTest - **** Starting TC001_AccountRegistraionTest ****
+14:23:57.533 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistraionTest - Clicked on clickMyAccount Link
+14:23:57.663 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistraionTest - **** Starting TC001_AccountRegistraionTest ****
+14:23:57.785 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistraionTest - Clicked on clickMyAccount Link
+14:23:58.398 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistraionTest - Clicked on clickRegister Link
+14:23:58.404 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistraionTest - Providind customer detail
+14:23:58.659 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistraionTest - Clicked on clickRegister Link
+14:23:58.660 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistraionTest - Providind customer detail
+14:24:00.909 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistraionTest - Finished TC001_AccountRegistraionTest 
+14:24:01.047 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistraionTest - Finished TC001_AccountRegistraionTest 
+15:01:49.675 [main] INFO  testCases.TC001_AccountRegistraionTest - **** Starting TC001_AccountRegistraionTest ****
+15:01:49.871 [main] INFO  testCases.TC001_AccountRegistraionTest - Clicked on clickMyAccount Link
+15:01:50.821 [main] INFO  testCases.TC001_AccountRegistraionTest - Clicked on clickRegister Link
+15:01:50.826 [main] INFO  testCases.TC001_AccountRegistraionTest - Providind customer detail
+15:01:52.844 [main] INFO  testCases.TC001_AccountRegistraionTest - Finished TC001_AccountRegistraionTest 
+11:24:20.864 [main] INFO  testCases.TC002_LoginTest - ****Starting TC_002_LoginTest****
+11:28:40.437 [main] INFO  testCases.TC002_LoginTest - ****Starting TC_002_LoginTest****
+11:35:10.057 [main] INFO  testCases.TC002_LoginTest - ****Starting TC_002_LoginTest****
+11:41:12.116 [main] INFO  testCases.TC002_LoginTest - ****Starting TC_002_LoginTest****
+11:47:17.766 [main] INFO  testCases.TC002_LoginTest - ****Starting TC_002_LoginTest****
+11:50:43.482 [main] INFO  testCases.TC002_LoginTest - ****Starting TC_002_LoginTest****
+11:52:11.285 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\91979\eclipse-workspace\OpencartV121\master.xml"
+11:52:11.438 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\91979\eclipse-workspace\OpencartV121\master.xml
+
+11:52:16.680 [main] INFO  testCases.TC002_LoginTest - ****Starting TC_002_LoginTest****
+11:57:12.199 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\91979\eclipse-workspace\OpencartV121\master.xml"
+11:57:12.354 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\91979\eclipse-workspace\OpencartV121\master.xml
+
+11:57:18.315 [main] INFO  testCases.TC002_LoginTest - ****Starting TC_002_LoginTest****
+11:57:18.900 [main] INFO  testCases.TC002_LoginTest - ****finish TC_002_LoginTest****
