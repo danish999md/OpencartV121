@@ -1,0 +1,61 @@
+15:12:42.065 [main] INFO  testCases.TC001_AccountRegistraionTest - Providind customer detail
+15:12:44.018 [main] INFO  testCases.TC001_AccountRegistraionTest - Finished TC001_AccountRegistraionTest 
+15:12:59.867 [main] INFO  testCases.TC002_LoginTest - ****Starting TC_002_LoginTest****
+15:13:04.506 [main] INFO  testCases.TC002_LoginTest - ****finish TC_002_LoginTest****
+10:40:50.154 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\91979\eclipse-workspace\OpencartV121\master.xml"
+10:41:00.249 [main] INFO  testCases.TC001_AccountRegistraionTest - **** Starting TC001_AccountRegistraionTest ****
+10:41:00.526 [main] INFO  testCases.TC001_AccountRegistraionTest - Clicked on clickMyAccount Link
+10:41:01.421 [main] INFO  testCases.TC001_AccountRegistraionTest - Clicked on clickRegister Link
+10:41:01.456 [main] INFO  testCases.TC001_AccountRegistraionTest - Providind customer detail
+10:41:03.749 [main] INFO  testCases.TC001_AccountRegistraionTest - Finished TC001_AccountRegistraionTest 
+10:41:09.311 [main] INFO  testCases.TC002_LoginTest - ****Starting TC_002_LoginTest****
+10:41:14.495 [main] INFO  testCases.TC002_LoginTest - ****finish TC_002_LoginTest****
+13:26:49.388 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\91979\eclipse-workspace\OpencartV121\master.xml"
+13:26:49.765 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\91979\eclipse-workspace\OpencartV121\master.xml
+
+13:26:59.852 [main] INFO  testCases.TC002_LoginTest - ****Starting TC_002_LoginTest****
+13:27:02.716 [main] INFO  testCases.TC002_LoginTest - ****finish TC_002_LoginTest****
+13:28:27.856 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\91979\eclipse-workspace\OpencartV121\master.xml"
+13:32:23.613 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\91979\eclipse-workspace\OpencartV121\master.xml"
+13:32:23.828 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\91979\eclipse-workspace\OpencartV121\master.xml
+
+13:32:30.809 [main] INFO  testCases.SerchTxt_use - **** Starting Dynamic Search Bar Test ****
+13:32:45.178 [main] INFO  testCases.SerchTxt_use - User entered product: iphone
+13:32:45.195 [main] INFO  testCases.SerchTxt_use - Entering product name into search bar...
+13:32:45.350 [main] INFO  testCases.SerchTxt_use - Clicking on search button...
+13:32:46.010 [main] INFO  testCases.SerchTxt_use - **** Search Bar Test Finished ****
+15:56:00.355 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\91979\eclipse-workspace\OpencartV121\master.xml"
+15:56:00.824 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\91979\eclipse-workspace\OpencartV121\master.xml
+
+15:56:09.959 [main] INFO  testCases.SerchTxt_use - **** Starting Dynamic Search Bar Test ****
+15:56:49.538 [main] INFO  testCases.SerchTxt_use - User entered product: iphone
+15:56:49.633 [main] INFO  testCases.SerchTxt_use - Entering product name into search bar...
+15:56:50.176 [main] INFO  testCases.SerchTxt_use - Clicking on search button...
+15:56:50.983 [main] INFO  testCases.SerchTxt_use - **** Search Bar Test Finished ****
+23:27:56.934 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\91979\eclipse-workspace\OpencartV121\master.xml"
+23:27:57.301 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\91979\eclipse-workspace\OpencartV121\master.xml
+
+23:28:08.211 [main] INFO  testCases.SerchTxt_use - **** Starting Dynamic Search Bar Test ****
+23:28:28.871 [main] INFO  testCases.SerchTxt_use - User entered product: iphone
+23:28:28.895 [main] INFO  testCases.SerchTxt_use - Entering product name into search bar...
+23:28:29.047 [main] INFO  testCases.SerchTxt_use - Clicking on search button...
+01:33:54.092 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\91979\eclipse-workspace\OpencartV121\master.xml"
+01:33:54.386 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\91979\eclipse-workspace\OpencartV121\master.xml
+
+01:34:04.228 [main] INFO  testCases.SerchTxt_use - **** Starting Dynamic Search Bar Test ****
+01:34:12.232 [main] INFO  testCases.SerchTxt_use - User entered product: iphone
+01:34:12.264 [main] INFO  testCases.SerchTxt_use - Entering product name into search bar...
+01:34:12.334 [main] INFO  testCases.SerchTxt_use - Clicking on search button...
+01:34:13.083 [main] INFO  testCases.SerchTxt_use - **** Search Bar Test Finished ****
+12:51:37.396 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\91979\eclipse-workspace\OpencartV121\crossbrowsertesting.xml"
+12:51:38.044 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\91979\eclipse-workspace\OpencartV121\crossbrowsertesting.xml
+
+12:51:55.799 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistraionTest - **** Starting TC001_AccountRegistraionTest ****
+12:51:56.279 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistraionTest - Clicked on clickMyAccount Link
+12:51:57.651 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistraionTest - Clicked on clickRegister Link
